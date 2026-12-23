@@ -1,0 +1,265 @@
+{
+  "name": "Xinyuehu Cursors",
+  "version": "1.0.0",
+  "canvas": [
+    64,
+    64
+  ],
+  "roles": [
+    {
+      "registry": "Arrow",
+      "zh": "正常选择",
+      "en": "Normal Select",
+      "file": "cursors/normal-select.ani",
+      "format": "ani",
+      "frames": 16,
+      "jiffies": 7,
+      "hotspot": [
+        4,
+        3
+      ],
+      "bytes": 271828,
+      "sha256": "58331dec4abc6a8c8f4d3396529791daf826db8bee9af830441a94ad76f804cb"
+    },
+    {
+      "registry": "Help",
+      "zh": "帮助选择",
+      "en": "Help Select",
+      "file": "cursors/help-select.ani",
+      "format": "ani",
+      "frames": 8,
+      "jiffies": 8,
+      "hotspot": [
+        4,
+        3
+      ],
+      "bytes": 136034,
+      "sha256": "3d68ce6e448b45e261b7b6e9c51228e909d1562e934425d7039fb74beb524f7a"
+    },
+    {
+      "registry": "AppStarting",
+      "zh": "后台运行",
+      "en": "Working in Background",
+      "file": "cursors/working-in-background.ani",
+      "format": "ani",
+      "frames": 8,
+      "jiffies": 6,
+      "hotspot": [
+        4,
+        3
+      ],
+      "bytes": 136044,
+      "sha256": "971f37b7a3f84e609c0afc75f7d41bfc6be59f7e2e63bb0c2cf8128b3dcea39e"
+    },
+    {
+      "registry": "Wait",
+      "zh": "忙",
+      "en": "Busy",
+      "file": "cursors/busy.ani",
+      "format": "ani",
+      "frames": 12,
+      "jiffies": 5,
+      "hotspot": [
+        32,
+        32
+      ],
+      "bytes": 203922,
+      "sha256": "4a4088de5ddf14d8dec92d079a74e08741fa143ba96dca69f0a9cc05b4cdeb33"
+    },
+    {
+      "registry": "Crosshair",
+      "zh": "精确选择",
+      "en": "Precision Select",
+      "file": "cursors/precision-select.cur",
+      "format": "cur",
+      "frames": 1,
+      "jiffies": 0,
+      "hotspot": [
+        32,
+        32
+      ],
+      "bytes": 16958,
+      "sha256": "5a99ae12d16744aa0880c6b7b9f193ea73c0228a9f23639ed29f752038ee7c99"
+    },
+    {
+      "registry": "IBeam",
+      "zh": "文本选择",
+      "en": "Text Select",
+      "file": "cursors/text-select.cur",
+      "format": "cur",
+      "frames": 1,
+      "jiffies": 0,
+      "hotspot": [
+        32,
+        32
+      ],
+      "bytes": 16958,
+      "sha256": "ff52bba2172d862ae8caec1834df039853c7444315fb48e01f2965dbb9ebf54a"
+    },
+    {
+      "registry": "NWPen",
+      "zh": "手写",
+      "en": "Handwriting",
+      "file": "cursors/handwriting.cur",
+      "format": "cur",
+      "frames": 1,
+      "jiffies": 0,
+      "hotspot": [
+        6,
+        58
+      ],
+      "bytes": 16958,
+      "sha256": "588274dee88145b36055d648f2491d8e323bbd2f0bab3627b1b366d6a193ebfd"
+    },
+    {
+      "registry": "No",
+      "zh": "不可用",
+      "en": "Unavailable",
+      "file": "cursors/unavailable.cur",
+      "format": "cur",
+      "frames": 1,
+      "jiffies": 0,
+      "hotspot": [
+        32,
+        32
+      ],
+      "bytes": 16958,
+      "sha256": "cb643bdb9d3743dd52f30930b569c073f510231b8119f9472d63805a3962636b"
+    },
+    {
+      "registry": "SizeNS",
+      "zh": "垂直调整大小",
+      "en": "Vertical Resize",
+      "file": "cursors/vertical-resize.cur",
+      "format": "cur",
+      "frames": 1,
+      "jiffies": 0,
+      "hotspot": [
+        32,
+        32
+      ],
+      "bytes": 16958,
+      "sha256": "e38389a8c471e031600060651d32d5b1535bdbea1fcd997e22a3a417e2a9312d"
+    },
+    {
+      "registry": "SizeWE",
+      "zh": "水平调整大小",
+      "en": "Horizontal Resize",
+      "file": "cursors/horizontal-resize.cur",
+      "format": "cur",
+      "frames": 1,
+      "jiffies": 0,
+      "hotspot": [
+        32,
+        32
+      ],
+      "bytes": 16958,
+      "sha256": "5d129b6dcd30000fd041e8c75bce817d9d1c3a7362409d86bb9f77056d4fcade"
+    },
+    {
+      "registry": "SizeNWSE",
+      "zh": "沿对角线调整大小 1",
+      "en": "Diagonal Resize 1",
+      "file": "cursors/diagonal-resize-nwse.cur",
+      "format": "cur",
+      "frames": 1,
+      "jiffies": 0,
+      "hotspot": [
+        32,
+        32
+      ],
+      "bytes": 16958,
+      "sha256": "eee35b47d9a377e6ef94784d22bbdefbaff932b9400394893412b1e96cf71140"
+    },
+    {
+      "registry": "SizeNESW",
+      "zh": "沿对角线调整大小 2",
+      "en": "Diagonal Resize 2",
+      "file": "cursors/diagonal-resize-nesw.cur",
+      "format": "cur",
+      "frames": 1,
+      "jiffies": 0,
+      "hotspot": [
+        32,
+        32
+      ],
+      "bytes": 16958,
+      "sha256": "1e5341ddf6b359514b8f1ae09677e799dce49a0319537f0a257bb9c05cc528c6"
+    },
+    {
+      "registry": "SizeAll",
+      "zh": "移动",
+      "en": "Move",
+      "file": "cursors/move.cur",
+      "format": "cur",
+      "frames": 1,
+      "jiffies": 0,
+      "hotspot": [
+        32,
+        32
+      ],
+      "bytes": 16958,
+      "sha256": "8a668e8339cdf3756bc63db614cdb4751819e609785776c27335a230fbdc7817"
+    },
+    {
+      "registry": "UpArrow",
+      "zh": "候选",
+      "en": "Alternate Select",
+      "file": "cursors/alternate-select.cur",
+      "format": "cur",
+      "frames": 1,
+      "jiffies": 0,
+      "hotspot": [
+        32,
+        4
+      ],
+      "bytes": 16958,
+      "sha256": "cef6f02f3db78b627ae054a5d823a73ce26af4f9363e9834d179990b87ce503f"
+    },
+    {
+      "registry": "Hand",
+      "zh": "链接选择",
+      "en": "Link Select",
+      "file": "cursors/link-select.ani",
+      "format": "ani",
+      "frames": 8,
+      "jiffies": 8,
+      "hotspot": [
+        27,
+        5
+      ],
+      "bytes": 136034,
+      "sha256": "5064f4e556c8ff7e0923b82e4369c3c7a10ef9f43fad79656e54014cc5687aa5"
+    },
+    {
+      "registry": "Pin",
+      "zh": "位置选择",
+      "en": "Location Select",
+      "file": "cursors/location-select.cur",
+      "format": "cur",
+      "frames": 1,
+      "jiffies": 0,
+      "hotspot": [
+        32,
+        61
+      ],
+      "bytes": 16958,
+      "sha256": "21d38b63d076ca2e930f8d2d6ca733bea7f64fc9c80c00d13ca4857121e8f6cc"
+    },
+    {
+      "registry": "Person",
+      "zh": "个人选择",
+      "en": "Person Select",
+      "file": "cursors/person-select.cur",
+      "format": "cur",
+      "frames": 1,
+      "jiffies": 0,
+      "hotspot": [
+        32,
+        32
+      ],
+      "bytes": 16958,
+      "sha256": "812f4a83103722dc12e6ab2bac87eb3c58dc03c9f201adc7d1ff8478b67e0bd4"
+    }
+  ]
+}
